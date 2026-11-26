@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!DOCTYPE struts-config PUBLIC
+          "-//Apache Software Foundation//DTD Struts Configuration 1.1//EN"
+          "struts-config_1_1.dtd">
+
+
+<struts-config>
+    <form-beans>
+        <form-bean name="homeForm" type="com.web.sebiweb.home.HomeForm"/>
+        <form-bean name="memberForm" type="com.web.sebiweb.boardmember.BoardMemberForm"/>
+        <form-bean name="otherForm" type="com.web.sebiweb.other.OtherForm"/>
+        <form-bean name="aboutForm" type="com.web.sebiweb.about.AboutForm"/>
+        <form-bean name="holidayForm" type="com.web.sebiweb.holiday.HolidayForm"/>
+    </form-beans>
+    
+    <global-exceptions>
+    
+    </global-exceptions>
+
+    <global-forwards>
+            <forward name="default" path="/index1.jsp"/>
+            <forward name="defaultuser" path="/index1.jsp"/>
+            <forward name="defaultsite" path="/defaultsite.jsp"/>
+            <forward name="defaultsite_hindi" path="/defaultsite_hindi.jsp"/>
+    </global-forwards>
+
+    <action-mappings>
+        <action path="/home/HomeAction"
+                type="com.web.sebiweb.home.HomeAction"
+                scope="request"
+                name="homeForm">
+                <forward name="edit_reg" path="/home/registration.jsp"/>
+                <forward name="myprofile" path="/home/profile.jsp"/>
+                <forward name="myprofile_hindi" path="/home/profile_hindi.jsp"/>
+                <forward name="entry_listing" path="/home/newslisting.jsp"/>
+                <forward name="entry_listing_archive" path="/home/newslistingcircarchive.jsp"/>
+                <forward name="entry_listing_hindi" path="/home/newslisting_hindi.jsp"/>
+                <forward name="entry_listing_archive_hindi" path="/home/newslistingcircarchive_hindi.jsp"/>
+                <forward name="entry_listing_all" path="/home/newslistingall.jsp"/>
+                <forward name="entry_listing_all_hindi" path="/home/newslistingall_hindi.jsp"/>
+                <forward name="entry_listing_legal" path="/home/newslistinglegal.jsp"/>
+                <forward name="entry_listing_legal_hindi" path="/home/newslistinglegal_hindi.jsp"/>
+                <forward name="notlogedin" path="/home/notlogedin.jsp"/>
+                <forward name="notlogedin_hindi" path="/home/notlogedin_hindi.jsp"/>
+                <forward name="createpassword" path="/home/createpassword.jsp"/>
+        </action>
+        <action path="/boardmember/BoardMemberAction"
+                type="com.web.sebiweb.boardmember.BoardMemberAction"
+                scope="request"
+                name="memberForm">
+                <forward name="memberPage" path="/boardmember/boardmember.jsp"/>
+                <forward name="formerPage" path="/boardmember/formermember.jsp"/>
+                <forward name="memberPage_inv" path="/boardmember/boardmember_inv.jsp"/>
+                <forward name="formerPage_inv" path="/boardmember/formermember_inv.jsp"/>
+                <forward name="memberPage_hindi" path="/boardmember/boardmember_hindi.jsp"/>
+                <forward name="formerPage_hindi" path="/boardmember/formermember_hindi.jsp"/>
+        </action>
+        <action path="/other/OtherAction"
+                type="com.web.sebiweb.other.OtherAction"
+                scope="request"
+                name="otherForm">
+                <forward name="commodities" path="/other/commodities.html"/>
+                <forward name="fmc_list_page" path="/other/fmcList.jsp"/>
+                <forward name="intermediary_list_page" path="/other/intermediary.jsp"/>
+                <forward name="intermediary_list_page_hindi" path="/other/intermediary_hindi.jsp"/>
+                <forward name="faq_list_page" path="/other/faq.jsp"/>
+                <forward name="faq_list_page_inv" path="/other/faq_inv.jsp"/>
+                <forward name="faq_list_page_hindi" path="/other/faqhindi.jsp"/>
+                <forward name="recg_intm_page" path="/other/recgintm.jsp"/>
+                <forward name="recg_intm_page_hindi" path="/other/recgintm_hindi.jsp"/>
+                <forward name="intm_fpi_page" path="/other/intmfpi.jsp"/>
+                <forward name="intm_fpi_page_hindi" path="/other/intmfpi_hindi.jsp"/>
+                <forward name="intm_fpifilter_page" path="/other/intmfpifilter.jsp"/>
+                <forward name="intm_fpifilter_page_hindi" path="/other/intmfpifilter_hindi.jsp"/>
+                <forward name="processing_page" path="/other/processing.jsp"/>
+                <forward name="processing_page_hindi" path="/other/processing_hindi.jsp"/>
+                <forward name="mutual_fund" path="/other/mutualfund.jsp"/>
+                <forward name="mutual_fund_details" path="/other/mutualfunddetails.jsp"/>
+                <forward name="fund_details" path="/other/funddetail.jsp"/>
+                <forward name="mutual_fund-sebi" path="/other/mutualfund-sebi.jsp"/>
+                <forward name="mutual_fund-details-sebi" path="/other/mutualfunddetails-sebi.jsp"/>
+                <forward name="fund_details-sebi" path="/other/funddetail-sebi.jsp"/>
+                <forward name="mfd" path="/other/mfd.jsp"/>
+                <forward name="mfdtrends" path="/other/mfdtrends.jsp"/>
+                <forward name="mfd_hindi" path="/other/mfd_hindi.jsp"/>
+                <forward name="mfdtrends_hindi" path="/other/mfdtrends_hindi.jsp"/>
+                <forward name="pmr" path="/other/pmr.jsp"/>
+                <forward name="pmr2021" path="/other/pmr2021.jsp"/>
+                <forward name="pmr2021phase2" path="/other/pmr2021phase2.jsp"/>
+                <forward name="pmrhindi" path="/other/pmr_hindi.jsp"/>
+                <forward name="intm_fpi_page_inv" path="/other/intmfpi_inv.jsp"/>
+                <forward name="cform" path="/other/cform.jsp"/>
+                <forward name="cformsuccess" path="/other/cformsuccess.jsp"/>
+                <forward name="mutual_fund_hindi" path="/other/mutualfund_hindi.jsp"/>
+                <forward name="mutual_fund_details_hindi" path="/other/mutualfunddetails_hindi.jsp"/>
+                <forward name="fund_details_hindi" path="/other/funddetail_hindi.jsp"/>
+                <forward name="cformnew" path="/other/cformnew.jsp"/>
+                <forward name="cformsuccessnew" path="/other/cformsuccessnew.jsp"/>
+                <forward name="cformnew1" path="/other/cformnew1.jsp"/>
+                <forward name="cformsuccessnew1" path="/other/cformsuccessnew1.jsp"/>
+                <forward name="cformnew1_law" path="/other/cformnew1_law.jsp"/>
+                <forward name="cformsuccessnew1_law" path="/other/cformsuccessnew1_law.jsp"/>
+                <forward name="cformnew2" path="/other/cformnew2.jsp"/>
+                <forward name="cformsuccessnew2" path="/other/cformsuccessnew2.jsp"/>
+                <forward name="cformnew_2020" path="/other/cformnew_2020.jsp"/>
+                <forward name="cformnew_2020_success" path="/other/cformnew_2020_success.jsp"/>
+                <forward name="cformnew_yp" path="/other/YoungProfessional.jsp"/>
+		<forward name="cformyp_success" path="/other/YPSuccess.jsp"/>
+                <forward name="LegalIntership" path="/other/LegalInternship.jsp"/>
+                <forward name="LegalForm_success" path="/other/LegalFormSuccess.jsp"/>
+        </action>
+        <action path="/about/AboutAction"
+                type="com.web.sebiweb.about.AboutAction"
+                scope="request"
+                name="aboutForm">
+                <forward name="committee" path="/about/committees.jsp"/>
+                <forward name="committee_hindi" path="/about/committees_hindi.jsp"/>
+                <forward name="committee_inv" path="/about/committees_inv.jsp"/>
+                <forward name="boardmeeting" path="/about/boardmeeting.jsp"/>
+                <forward name="boardmeeting_inv" path="/about/boardmeeting_inv.jsp"/>
+                <forward name="boardmeeting_hindi" path="/about/boardmeeting_hindi.jsp"/>
+                <forward name="tenders" path="/about/tenders.jsp"/>
+                <forward name="tenders_hindi" path="/about/tenders_hindi.jsp"/>
+                <forward name="view_member" path="/about/comm_member.jsp"/>
+                <forward name="view_member_inv" path="/about/comm_member_inv.jsp"/>
+                <forward name="view_member_hindi" path="/about/comm_member_hindi.jsp"/>
+                <forward name="quicklink" path="/about/quickreso.jsp"/>
+                <forward name="vacancies" path="/about/vacancies.jsp"/>
+                <forward name="vacancies_hindi" path="/about/vacancies_hindi.jsp"/>
+                <forward name="internship" path="/about/internship.jsp"/>
+                <forward name="internship_hindi" path="/about/internship_hindi.jsp"/>
+                <forward name="results" path="/about/results.jsp"/>
+                <forward name="results_hindi" path="/about/results_hindi.jsp"/>
+                <forward name="miscellaneous" path="/about/miscellaneous.jsp"/>
+                <forward name="miscellaneous_hindi" path="/about/miscellaneous_hindi.jsp"/>
+        </action>
+        <action path="/holiday/HolidayAction"
+                type="com.web.sebiweb.holiday.HolidayAction"
+                scope="request"
+                name="holidayForm">
+                <forward name="holiday" path="/holiday/index.jsp"/>
+                <forward name="holiday_hindi" path="/holiday/index_hindi.jsp"/>
+                <forward name="holiday_inv" path="/holiday/index_inv.jsp"/>
+        </action>
+        <action path="/other/IntmExportAction"
+            type="com.web.sebiweb.other.IntmExportAction"
+            scope="request"
+            name="otherForm">
+        </action>
+    </action-mappings>
+    
+    <controller></controller>
+
+    <message-resources></message-resources>
+  
+</struts-config>
+

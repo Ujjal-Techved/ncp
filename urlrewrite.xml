@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE urlrewrite PUBLIC "-//tuckey.org//DTD UrlRewrite 3.2//EN"
+        "http://tuckey.org/res/dtds/urlrewrite3.2.dtd">
+
+<!--
+
+    Configuration file for UrlRewriteFilter
+    http://tuckey.org/urlrewrite/
+
+-->
+<urlrewrite>
+    
+    <rule>
+        <from>/home/detail/([0-9]+)/([a-z]+)/(.*)$</from>
+        <to>/home/HomeAction.do?doDetail=yes&amp;entryId=$1&amp;fromIndex=$2</to>
+    </rule>   
+    
+    <rule>
+        <from>/home/section/([0-9]+)/(.*)$</from>
+        <to>/home/HomeAction.do?doSectionList=yes&amp;sid=$1</to>
+    </rule>
+    
+    <rule>
+        <from>/home/list/([0-9]+)/([0-9]+)/([0-9]+)/([0-9]+)/(.*)$</from>
+        <to>/home/HomeAction.do?doList=yes&amp;sid=$1&amp;ssid=$2&amp;ssid1=$3&amp;subMenuFlag=$4</to>
+    </rule>
+    
+    <rule>
+        <from>/userview/detail/([0-9]+)/([0-9]+)/(.*)$</from>
+        <to>/intermediaries/IntermediariesAction.do?doDetail=yes&amp;type=$1&amp;entryId=$2</to>
+    </rule>
+    
+</urlrewrite>
+
+

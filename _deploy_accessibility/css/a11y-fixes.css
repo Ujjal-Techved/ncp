@@ -1,0 +1,52 @@
+/* a11y-fixes.css - FY 26-27 accessibility audit fixes. Load after all other stylesheets. */
+
+/* Visually hidden text for screen readers */
+.a11y-sr-only {
+    position: absolute !important; width: 1px !important; height: 1px !important;
+    padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important;
+}
+
+/* Focus indicator: black ring + white halo = 3:1 or more on light and dark backgrounds
+   (SEB-85677, SEB-91661, SEB-91638) */
+a:focus, button:focus, input:focus, select:focus, textarea:focus, [tabindex]:focus, [role="button"]:focus {
+    outline: 3px solid #000000 !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 5px #FFFFFF !important;
+}
+
+/* Left menu link text on focus / hover / active: white on #4A7497 (5.3:1) (SEB-91680) */
+.metismenu a:focus, .metismenu a:hover, .metismenu .sub_active, .sub_active_class {
+    color: #FFFFFF !important;
+    background-color: #4A7497 !important;
+}
+
+/* Calendar dates: black text on green / salmon (9.6:1, 8.1:1) + symbol (SEB-91275, SEB-91415) */
+#caldiv .a11y-hearing, #caldiv .a11y-holiday,
+#caldiv .a11y-hearing a, #caldiv .a11y-holiday a { color: #000000 !important; font-weight: bold; }
+#caldiv .a11y-cal-mark { font-size: 0.7em; margin-left: 2px; }
+
+/* Orders of SAT: date fields no longer laid out as a table (SEB-88081) */
+.date_picker_area .input-group { display: block !important; }
+.date_picker_area .input-group .form-control { display: block !important; }
+
+/* Reflow at 320 CSS px: share bar wraps under the heading (SEB-84839) */
+@media (max-width: 480px) {
+    .social-share-btn, .social-share {
+        position: static !important; float: none !important; clear: both;
+        display: flex !important; flex-wrap: wrap; margin: 8px 0 !important; width: auto !important;
+    }
+    h1 { white-space: normal !important; word-wrap: break-word; }
+}
+
+/* Scrolling notices: Pause / Play button (SEB-88346) */
+.header-marquee { position: relative; }
+.a11y-marquee-toggle {
+    float: left; margin: 2px 8px 2px 4px; padding: 2px 10px;
+    font-size: 12px; line-height: 18px; color: #FFFFFF; background: #255379;
+    border: 1px solid #FFFFFF; border-radius: 3px; cursor: pointer; position: relative; z-index: 2;
+}
+.a11y-paused *, .a11y-paused { animation-play-state: paused !important; -webkit-animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) {
+    .header-marquee * { animation-play-state: paused !important; }
+}

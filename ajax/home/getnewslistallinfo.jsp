@@ -1,0 +1,376 @@
+<%@page contentType="text/html"%>
+<%@page language="java" import="java.util.ArrayList"%>
+<%@page import="java.io.File"%>
+<%@page pageEncoding="UTF-8"%>
+<%@page import="com.web.sebiweb.home.HomeInfo"%>
+
+<%!
+    /* ===== NCIIPC DAST-001 (CWE-79) output-encoding helpers ===== */
+    private static final java.util.regex.Pattern XSS_ENTITY =
+        java.util.regex.Pattern.compile("&(#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6}|[a-zA-Z][a-zA-Z0-9]{1,31});");
+    /** HTML-encode for text and quoted attributes. Existing entities (&amp; &#39; ...) are kept, so DB text is not double-encoded. */
+    private static String xssEnc(String s) {
+        if (s == null) return "";
+        int n = s.length();
+        StringBuilder b = new StringBuilder(n + 16);
+        for (int i = 0; i < n; i++) {
+            char c = s.charAt(i);
+            switch (c) {
+                case '&': {
+                    java.util.regex.Matcher m = XSS_ENTITY.matcher(s);
+                    m.region(i, n);
+                    if (m.lookingAt()) { b.append(m.group()); i = m.end() - 1; } else b.append("&amp;");
+                    break;
+                }
+                case '<':  b.append("&lt;");   break;
+                case '>':  b.append("&gt;");   break;
+                case '"':  b.append("&quot;"); break;
+                case '\'': b.append("&#39;");  break;
+                case '`':  b.append("&#96;");  break;
+                default:
+                    if (c < 0x20 && c != '\t' && c != '\n' && c != '\r') b.append(' '); else b.append(c);
+            }
+        }
+        return b.toString();
+    }
+    /** Encoded URL for href/src; javascript:, data:, vbscript: etc. become "#". */
+    private static String xssUrl(String u) {
+        if (u == null) return "#";
+        String t = u.trim();
+        String l = t.toLowerCase().replaceAll("[\\s\\u0000-\\u001f]", "");
+        if (l.startsWith("http://") || l.startsWith("https://")) return xssEnc(t);
+        int colon = l.indexOf(':'), slash = l.indexOf('/');
+        if (colon == -1 || (slash != -1 && slash < colon)) return xssEnc(t);
+        return "#";
+    }
+    /** For a value placed inside a JS string inside an HTML attribute, e.g. onclick="f('VALUE')". */
+    private static String xssJs(String s) {
+        if (s == null) return "";
+        StringBuilder b = new StringBuilder(s.length() + 16);
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            if (Character.isLetterOrDigit(c) || c == ' ' || c == '-' || c == '_' || c == '.' || c == ',') b.append(c);
+            else { String h = Integer.toHexString(c); b.append("\\u"); for (int k = h.length(); k < 4; k++) b.append('0'); b.append(h); }
+        }
+        return b.toString();
+    }
+%>
+<jsp:useBean id="home" class="com.web.sebiweb.home.Home" scope="page"/>
+<%
+try
+{
+    if(request.getMethod().equalsIgnoreCase("post"))
+    {
+        int showsizelist = home.getCountList("show_size_list");
+        StringBuilder str = new StringBuilder();
+        String websitePath = home.getMainPath("website_path");
+        String search = request.getParameter("search") != null && !request.getParameter("search").equals("Search by Title") ? home.replacefordir(request.getParameter("search")) : "";
+        String fromDate = request.getParameter("fromDate") != null && !request.getParameter("fromDate").equals("DD-MM-YYYY") ? home.replacefordir(request.getParameter("fromDate")) : "";
+        String toDate = request.getParameter("toDate") != null && !request.getParameter("toDate").equals("DD-MM-YYYY") ? home.replacefordir(request.getParameter("toDate")) : "";
+
+        String nextValue = request.getParameter("nextValue") != null && !request.getParameter("nextValue").equals("") && !request.getParameter("nextValue").equals("undefined") ? home.replacefordir(request.getParameter("nextValue")) : "0";
+        String page_value = request.getParameter("page") != null && !request.getParameter("page").equals("") && !request.getParameter("page").equals("Page No") && !request.getParameter("nextValue").equals("undefined") ? home.replacefordir(request.getParameter("page")) : "0";
+        String deptIds = request.getParameter("deptId") != null && !request.getParameter("deptId").equals("") && !request.getParameter("deptId").equals("undefined") ? home.replacefordir(request.getParameter("deptId")) : "-1";
+        String sids = request.getParameter("sid") != null && !request.getParameter("sid").equals("") && !request.getParameter("sid").equals("undefined") ? home.replacefordir(request.getParameter("sid")) : "-1";
+        String ssids = request.getParameter("ssid") != null && !request.getParameter("ssid").equals("") && !request.getParameter("ssid").equals("undefined") ? home.replacefordir(request.getParameter("ssid")) : "-1";
+        String smids = request.getParameter("smid") != null && !request.getParameter("smid").equals("") && !request.getParameter("smid").equals("undefined") ? home.replacefordir(request.getParameter("smid")) : "-1";
+        String cids = request.getParameter("cid") != null && !request.getParameter("cid").equals("") && !request.getParameter("cid").equals("undefined") ? home.replacefordir(request.getParameter("cid")) : "-1";
+        String dodirects = request.getParameter("doDirect") != null && !request.getParameter("doDirect").equals("") && !request.getParameter("doDirect").equals("undefined") ? home.replacefordir(request.getParameter("doDirect")) : "-1";
+        int n = Integer.parseInt(nextValue);
+        int dodirect = Integer.parseInt(dodirects);
+        int deptId = Integer.parseInt(deptIds);
+        int sid = Integer.parseInt(sids);
+        int ssid = Integer.parseInt(ssids);
+        int smid = Integer.parseInt(smids);
+        int cid = Integer.parseInt(cids);
+        int m = n;
+        int next_value = 0;
+        int pg_val = Integer.parseInt(page_value);
+        String next1 = request.getParameter("next") != null ? request.getParameter("next") : "";
+        if(next1 != null && next1.equals("n"))
+        {
+            if (dodirect >= 0)
+            {
+                n = dodirect;
+                next_value = dodirect + 1;
+            }
+            else
+            {
+                n = n;
+                next_value = m+1;
+            }
+        }
+        else if(next1!= null && next1.equals("p"))
+        {
+            n = n-2;
+            next_value = m - 1;
+        }
+        else if(next1 != null && next1.equals("s"))
+        {
+            n = 0;
+            next_value = 1;
+        }
+        if(pg_val > 0)
+        {
+            n = pg_val - 1;
+            next_value = pg_val;
+        }
+        session.setAttribute("NEXTVALUE", next_value+"");
+        int recordsperpage = home.getCount();
+        ArrayList list = new ArrayList();
+        int count = 0;
+        if(next1.equals("p") || next1.equals("n"))
+        {
+            if(ssid == Integer.parseInt(home.getMainPath("ssid_actReg")))
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, -1, cid, smid, 0, n, recordsperpage);
+            else if(ssid == Integer.parseInt(home.getMainPath("ssid_rulesReg")))
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, -1, cid, smid, 0, n, recordsperpage);
+            else if(ssid == Integer.parseInt(home.getMainPath("ssid_regulation")))
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, -1, cid, smid, 0, n, recordsperpage);
+            else
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, smid, cid, 0, 0, n, recordsperpage);
+        }
+        else
+        {
+            if(ssid == Integer.parseInt(home.getMainPath("ssid_actReg")))
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, -1, cid, smid, 0, 0, recordsperpage);
+            else if(ssid == Integer.parseInt(home.getMainPath("ssid_rulesReg")))
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, -1, cid, smid, 0, 0, recordsperpage);
+            else if(ssid == Integer.parseInt(home.getMainPath("ssid_regulation")))
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, -1, cid, smid, 0, 0, recordsperpage);
+            else
+                list = home.getEntryByName(search, fromDate, toDate, deptId, sid, ssid, smid, cid, 0, 0, 0, recordsperpage);
+        }
+        if(list != null && list.size() > 0)
+        {
+            HomeInfo cinfo = (HomeInfo) list.get(list.size() - 1);
+            count = cinfo.getEntryId();
+            list.remove(list.size() - 1);
+        }
+        session.setAttribute("COUNT_LIST", count+"");
+        session.setAttribute("ENTRY_LIST", list);
+        int pageSize = count / recordsperpage;
+        if(count % recordsperpage > 0)
+            pageSize = pageSize + 1;
+
+        int newsCount = count;
+        String prev = "";
+        String prevclose = "";
+        String next = "";
+        String nextclose = "";
+        int last = 0;
+        int total = list.size();
+        str.append("<input type='hidden' name='totalpage' value="+ pageSize +" />");
+        str.append("<input type='hidden' name='nextDel' value='"+ total +"'/>");
+        str.append("<input type='hidden' name='nextValue' value='"+ (next_value) +"'/>");
+        if (n == 0 && newsCount > recordsperpage)
+        {
+            next = "<li><a href=\"javascript: searchFormNewsListAll('n','-1')\" title='Next' aria-label='Next page'><i class='fa'>";
+            nextclose = "</i></a></li>";
+        }
+        else if (n > 0 && newsCount > ((n*recordsperpage) + recordsperpage))
+        {
+            next = "<li><a href=\"javascript: searchFormNewsListAll('n','-1')\" title='Next' aria-label='Next page'><i class='fa'>";
+            nextclose = "</i></a></li>";
+            prev = "<li><a href=\"javascript: searchFormNewsListAll('p','-1')\" title='Prev' aria-label='Previous page'><i class='fa fa-angle-left'>";
+            prevclose = "</i></a></li>";
+        }
+        else if (n > 0 && newsCount <= ((n*recordsperpage) + recordsperpage))
+        {
+            prev = "<li><a href=\"javascript: searchFormNewsListAll('p','-1')\" title='Prev' aria-label='Previous page'><i class='fa fa-angle-left'>";
+            prevclose = "</i></a></li>";
+            last = newsCount;
+        }
+        else
+        {
+           recordsperpage = newsCount;
+        }
+        int value =  n*recordsperpage + 1;
+        int value1 =  last > 0 ? last : n*recordsperpage + recordsperpage;
+        int test = n;
+        int noOfPages = 1;
+        if (recordsperpage > 0)
+        {
+            noOfPages = newsCount / recordsperpage;
+            if (newsCount % recordsperpage > 0)
+                noOfPages += 1;
+        }
+        if(total > 0)
+        {
+            str.append("<div class='pagination'>");
+                str.append("<div class='pagination_inner'>");
+                str.append("<p>&nbsp;"+(value)+" to "+(value1)+" of "+(newsCount)+" records</p>");
+                str.append("</div>");
+                str.append("<div class='pagination_outer' role='navigation' aria-label='Pagination'>");
+                str.append("<ul>");
+                if(noOfPages > 1 && next_value != 1)
+                    str.append("<li><a href=\"javascript: searchFormNewsListAll('n', '0');\" title='First' aria-label='First page'><i class='fa fa-angle-double-left'></i></a></li>");
+                str.append(prev+prevclose);
+                int a1 = test - showsizelist;
+                int a2 = test + showsizelist;
+                for(int ii = a1; ii <= a2; ii++)
+                {
+                    if(ii >= 0 && ii < noOfPages)
+                    {
+                        if(ii == test)
+                        {
+                            str.append ("<li><a class='active' aria-current='page' aria-label='Page "+(ii+1)+"'>"+(ii+1)+"</a></li>");
+                        }
+                        else
+                        {
+                            str.append ("<li><a href=\"javascript: searchFormNewsListAll('n', '"+ii+"');\" aria-label='Page "+(ii+1)+"'>"+(ii+1)+"</a></li>");
+                        }
+                    }
+                }
+                str.append(next+nextclose);
+                if (noOfPages > 1 && next_value != noOfPages)
+                     str.append("<li class=''><a href=\"javascript: searchFormNewsListAll('n','"+(noOfPages  - 1)+"');\" title='Last' aria-label='Last page'><i class='fa fa-angle-double-right'></i></a></li>");
+                str.append("</ul>");
+                str.append("</div>");
+            str.append("</div>");
+
+            str.append("<div class='main_full top_space'>");
+            str.append("<div class='table-scrollable'>");
+            str.append("<table class='table table-striped table-bordered table-hover bordered fix_table dataTable no-footer' id='sample_1' role='grid' aria-describedby='sample_1_info'>");
+            str.append("<thead>");
+            str.append("<tr role='row'>");
+            str.append("<th style='width:18%'>Date</th>");
+            str.append("<th style='width:18%'>Type</th>");
+            if(cid == 71)
+                str.append("<th style='width:18%'>Department Name</td>");
+            str.append("<th>Title</th>");
+            str.append("</tr>");
+            str.append("</thead>");
+            HomeInfo info = null;
+            String name, title, reportDate,ext="",url, folderName = "";        
+            for (int i = 0; i < total; i++)
+            {
+                try
+                {
+                    info = (HomeInfo) list.get(i);
+                    if (info != null)
+                    {
+                        name = info.getSname() != null ? info.getSname() : "";
+                        title = xssEnc(info.getTitle());
+                        reportDate = xssEnc(info.getEntryDate());
+                        folderName = info.getFolderName() != null ? info.getFolderName() : "";
+
+                        if(!folderName.equals("") && folderName.lastIndexOf(".") != -1)
+                            ext = folderName.substring(folderName.lastIndexOf("."));
+                        if(ext.equals(".rar") || ext.equals(".zip"))
+                            ext = "download";
+                        else
+                            ext="";
+                        int httpexists = -1;
+                        if(!folderName.equals("") && folderName.indexOf("http") != -1)
+                            httpexists = folderName.indexOf("http");
+                        if(httpexists == 0)
+                            url = folderName;
+                        else
+                            url = websitePath+folderName;
+                        str.append("<tr role='row' class='odd'>");
+                        str.append("<td>"+reportDate+"</td>");
+                        str.append("<td>");
+                        if(name != null && !name.equals(""))
+                            str.append(name);
+                        else
+                            str.append("Others");
+                        str.append("</td>");
+                        if(cid == 71)
+                            str.append("<td>"+(info.getDeptName() != null ? info.getDeptName() : "")+"</td>");
+                        str.append("<td><a href='"+xssUrl(url)+"' "+ext+" title=\""+title+"\" target=\"_blank\" class='points'>"+title +"</a></td>");
+                        str.append("</tr>");
+                    }
+                    info = null;
+                }
+                catch(Exception e){}
+            }
+            str.append("</tbody>");
+            str.append("</table>");
+            str.append("</div>");
+            str.append("</div>");
+            str.append("<div class='pagination'>");
+                str.append("<div class='pagination_inner'>");
+                str.append("<p>&nbsp;"+(value)+" to "+(value1)+" of "+(newsCount)+" records</p>");
+                str.append("</div>");
+                str.append("<div class='pagination_outer' role='navigation' aria-label='Pagination'>");
+                str.append("<ul>");
+                if(noOfPages > 1 && next_value != 1)
+                    str.append("<li><a href=\"javascript: searchFormNewsListAll('n', '0');\" title='First' aria-label='First page'><i class='fa fa-angle-double-left'></i></a></li>");
+                str.append(prev+prevclose);
+                for(int ii = a1; ii <= a2; ii++)
+                {
+                    if(ii >= 0 && ii < noOfPages)
+                    {
+                        if(ii == test)
+                        {
+                            str.append ("<li><a class='active' aria-current='page' aria-label='Page "+(ii+1)+"'>"+(ii+1)+"</a></li>");
+                        }
+                        else
+                        {
+                            str.append ("<li><a href=\"javascript: searchFormNewsListAll('n', '"+ii+"');\" aria-label='Page "+(ii+1)+"'>"+(ii+1)+"</a></li>");
+                        }
+                    }
+                }
+                str.append(next+nextclose);
+                if (noOfPages > 1 && next_value != noOfPages)
+                     str.append("<li class=''><a href=\"javascript: searchFormNewsListAll('n','"+(noOfPages  - 1)+"');\" title='Last' aria-label='Last page'><i class='fa fa-angle-double-right'></i></a></li>");
+                str.append("</ul>");
+                str.append("</div>");
+            str.append("</div>");
+        }
+        else
+        {
+           str.append("<div class='pagination'>");
+            str.append("<div class='pagination_inner'>");
+            str.append("<p>"+home.getMainPath("record_not_found")+"</p>");
+            str.append("</div>");
+            str.append("</div>");
+        }
+        String sText = request.getParameter("sText") != null && !request.getParameter("sText").equals("") ? xssEnc(request.getParameter("sText")) : "";
+        String ssText = request.getParameter("ssText") != null && !request.getParameter("ssText").equals("") ? xssEnc(request.getParameter("ssText")) : "";
+        String smText = request.getParameter("smText") != null && !request.getParameter("smText").equals("") ? xssEnc(request.getParameter("smText")) : "";
+        String cText = request.getParameter("cText") != null && !request.getParameter("cText").equals("") ? xssEnc(request.getParameter("cText")) : "";
+        StringBuilder sb = new StringBuilder();
+        sb.append("<li><a href='"+websitePath+"index.html'>Home</a> </li>");
+        sb.append("<li role='none' aria-hidden='true'>&raquo;</li>");
+        if(smid <= 0 && ssid <= 0)
+        {
+            sb.append("<li class='active_page'>"+(sid > 0 ? sText : "News Listing")+"</li>");
+            if(cid > 0)
+                sb.append("&nbsp;<li>: "+cText+"</li>");
+        }
+        else
+        {
+            sb.append("<li><a href='"+websitePath+(sText.toLowerCase())+".html'>"+sText+"</a></li>");
+        }
+        if(smid > 0 && smText != null && !smText.equals(""))
+        {
+            sb.append("<li role='none' aria-hidden='true'>&raquo;</li>");
+            sb.append("<li><a href='"+websitePath+(ssText.toLowerCase())+".html'>"+ssText+"</a></li>");
+            sb.append("<li role='none' aria-hidden='true'>&raquo;</li>");
+            sb.append("<li class='active_page'>"+smText+"</li>");
+            if(cid > 0)
+                sb.append("&nbsp;<li> : "+cText+"</li>");
+        }
+        if(ssid > 0 && ssText != null && !ssText.equals("") && smid <= 0)
+        {
+            sb.append("<li role='none' aria-hidden='true'>&raquo;</li>");
+            sb.append("<li class='active_page'>"+ssText+"</li>");
+            if(cid > 0)
+                sb.append("&nbsp;<li>: "+cText+"</li>");
+        }
+        String s1 = str.toString();
+        s1 = s1 + "#@#" + sb.toString();
+        response.getWriter().write(s1);
+    }
+    else
+    {
+        response.getWriter().write("Invalid Method");
+    }
+}
+catch(Exception e)
+{    
+    e.printStackTrace();
+}
+%>

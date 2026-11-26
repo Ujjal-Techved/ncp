@@ -1,0 +1,40 @@
+.response_check {
+    background-color: #255379;
+    color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 6px 13px;
+    text-align: left;
+    margin-right: 10px;
+    float: left;
+}
+
+.response_check:visited, .response_check:link{color: #fff;}
+.response_check:hover{color: #fff;}
+.response_check:active{color: #fff;}
+
+.download {
+    background-color: #255379;
+    color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 6px 13px;
+    text-align: right;
+    margin-right: 10px;
+    float: right;
+}
+
+.download:visited, .download:link{color: #fff;}
+.download:hover{color: #fff;}
+
+#summary {
+    margin-top: 15px;
+    display: inline-block;
+    border: 1px solid black;
+    background-color: #efecec;
+    padding-left: 10px;
+}
+
+.sm_label {
+    font-size: 12px;
+    line-height: 25px;
+    font-weight: 700;
+}

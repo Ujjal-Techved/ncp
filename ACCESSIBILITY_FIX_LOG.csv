@@ -1,0 +1,1079 @@
+﻿Issue IDs,Fix group,File,Change,Occurrences,Status
+"SEB-85626, SEB-85636",G6,400.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,400.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,404.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,404.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,500.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,500.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,503.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,503.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+-,-,footer.jsp,SKIPPED: not UTF-8,0,Fixed - verify on UAT
+SEB-85650,G6,about/boardmeeting.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/boardmeeting.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/boardmeeting.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,about/boardmeeting_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/boardmeeting_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/boardmeeting_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/boardmeeting_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/boardmeeting_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,about/comm_member.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/comm_member.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/comm_member.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,about/comm_member_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/comm_member_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/comm_member_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/comm_member_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/comm_member_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/committees.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/committees.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/committees.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/committees.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/committees.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/committees_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/committees_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/committees_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/committees_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/committees_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/committees_inv.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/committees_inv.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/committees_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/committees_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/internship.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/internship.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/internship.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/internship.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/internship.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/internship.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/internship.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/internship.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/internship.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/internship.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/internship.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/internship.jsp,"Search label: ""Search By Title""",1,Fixed - verify on UAT
+All groups,Assets,about/internship.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/internship_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/internship_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/internship_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/internship_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/internship_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/internship_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/internship_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/internship_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/internship_hindi.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/internship_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/internship_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/internship_hindi.jsp,Search label matches placeholder (Hindi),1,Fixed - verify on UAT
+All groups,Assets,about/internship_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/miscellaneous.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/miscellaneous.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/miscellaneous.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/miscellaneous.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/miscellaneous.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/miscellaneous.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/miscellaneous.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/miscellaneous.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/miscellaneous.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/miscellaneous.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/miscellaneous.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/miscellaneous.jsp,"Search label: ""Search By Title""",1,Fixed - verify on UAT
+All groups,Assets,about/miscellaneous.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/miscellaneous_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/miscellaneous_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/miscellaneous_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/miscellaneous_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/miscellaneous_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/miscellaneous_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/miscellaneous_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/miscellaneous_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/miscellaneous_hindi.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/miscellaneous_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/miscellaneous_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/miscellaneous_hindi.jsp,Search label matches placeholder (Hindi),1,Fixed - verify on UAT
+All groups,Assets,about/miscellaneous_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,about/orgchart-grid.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/orgchart-grid.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/orgchart-grid.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,about/quickreso.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/quickreso.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,about/quickreso.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/results.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/results.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/results.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/results.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/results.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/results.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/results.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/results.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/results.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/results.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/results.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/results.jsp,"Search label: ""Search By Title""",1,Fixed - verify on UAT
+All groups,Assets,about/results.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/results_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/results_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/results_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/results_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/results_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/results_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/results_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/results_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/results_hindi.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/results_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/results_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/results_hindi.jsp,Search label matches placeholder (Hindi),1,Fixed - verify on UAT
+All groups,Assets,about/results_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/tenders.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/tenders.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/tenders.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/tenders.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/tenders.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/tenders.jsp,Inner <header> not a banner landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/tenders.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/tenders.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,about/tenders.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/tenders.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,about/tenders.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,about/tenders.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-87645,G1,about/tenders.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,about/tenders.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,about/tenders.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,about/tenders.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,about/tenders.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,about/tenders.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/tenders_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/tenders_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/tenders_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/tenders_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/tenders_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/tenders_hindi.jsp,Inner <header> not a banner landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/tenders_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/tenders_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,about/tenders_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/tenders_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,about/tenders_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,about/tenders_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-87645,G1,about/tenders_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,about/tenders_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,about/tenders_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,about/tenders_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,about/tenders_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,about/tenders_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/vacancies.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/vacancies.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/vacancies.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/vacancies.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/vacancies.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/vacancies.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/vacancies.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/vacancies.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/vacancies.jsp,Menu link text no longer marked as <h2>,1,Fixed - verify on UAT
+SEB-90514,G6,about/vacancies.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-88332,G4,about/vacancies.jsp,Fixed broken </aVacancies> tag that created the empty links,1,Fixed - verify on UAT
+SEB-88332,G4,about/vacancies.jsp,Closed unclosed <span> inside menu link,1,Fixed - verify on UAT
+SEB-85650,G6,about/vacancies.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+SEB-91441,G6,about/vacancies.jsp,Breadcrumb separator <li> role=none,5,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/vacancies.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/vacancies.jsp,"Search label: ""Search By Title""",1,Fixed - verify on UAT
+All groups,Assets,about/vacancies.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,about/vacancies_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/vacancies_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,about/vacancies_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,about/vacancies_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,about/vacancies_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,about/vacancies_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,about/vacancies_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,about/vacancies_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-90514,G6,about/vacancies_hindi.jsp,Menu arrow icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,about/vacancies_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,about/vacancies_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91456,G7,about/vacancies_hindi.jsp,Search label matches placeholder (Hindi),1,Fixed - verify on UAT
+All groups,Assets,about/vacancies_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-87645,G1,ajax/department/getdeptarticleinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/department/getdeptarticleinfo.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/department/getdeptarticleinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/department/getdeptarticleinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-87645,G1,ajax/department/getrulereginfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/department/getrulereginfo.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/department/getrulereginfo.jsp,"Page links labelled ""Page N""",1,Fixed - verify on UAT
+SEB-87712,G1,ajax/department/getrulereginfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-87645,G1,ajax/home/getArchiveCircularlistinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveCircularlistinfo.jsp,"Current page link: aria-current + ""Page N""",1,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveCircularlistinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/home/getArchiveCircularlistinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajax/home/getArchiveCircularlistinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-85696,G4,ajax/home/getArchiveCircularlistinfo.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,ajax/home/getArchiveGeneralOrderlistinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveGeneralOrderlistinfo.jsp,"Current page link: aria-current + ""Page N""",1,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveGeneralOrderlistinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/home/getArchiveGeneralOrderlistinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajax/home/getArchiveGeneralOrderlistinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-85696,G4,ajax/home/getArchiveGeneralOrderlistinfo.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,ajax/home/getArchiveGuidelinelistinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveGuidelinelistinfo.jsp,"Current page link: aria-current + ""Page N""",1,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveGuidelinelistinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/home/getArchiveGuidelinelistinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajax/home/getArchiveGuidelinelistinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-85696,G4,ajax/home/getArchiveGuidelinelistinfo.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,ajax/home/getArchiveMasterCircularlistinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveMasterCircularlistinfo.jsp,"Current page link: aria-current + ""Page N""",1,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveMasterCircularlistinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/home/getArchiveMasterCircularlistinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajax/home/getArchiveMasterCircularlistinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-85696,G4,ajax/home/getArchiveMasterCircularlistinfo.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,ajax/home/getArchiveMufunDralistinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveMufunDralistinfo.jsp,"Current page link: aria-current + ""Page N""",1,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getArchiveMufunDralistinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/home/getArchiveMufunDralistinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajax/home/getArchiveMufunDralistinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-85696,G4,ajax/home/getArchiveMufunDralistinfo.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,ajax/home/getnewslistallinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getnewslistallinfo.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getnewslistallinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/home/getnewslistallinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajax/home/getnewslistallinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-87645,G1,ajax/home/getnewslistinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getnewslistinfo.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/home/getnewslistinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/home/getnewslistinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajax/home/getnewslistinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-85696,G4,ajax/home/getnewslistinfo.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,ajax/search/search.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/search/search.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/search/search.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/search/search.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-87645,G1,ajax/search/section-search.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/search/section-search.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajax/search/section-search.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajax/search/section-search.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-87645,G1,ajaxhindi/department/getdeptarticleinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajaxhindi/department/getdeptarticleinfo.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajaxhindi/department/getdeptarticleinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajaxhindi/department/getdeptarticleinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-87645,G1,ajaxhindi/home/getnewslistallinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajaxhindi/home/getnewslistallinfo.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajaxhindi/home/getnewslistallinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajaxhindi/home/getnewslistallinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajaxhindi/home/getnewslistallinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-87645,G1,ajaxhindi/home/getnewslistinfo.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajaxhindi/home/getnewslistinfo.jsp,"Current page link: aria-current + ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,ajaxhindi/home/getnewslistinfo.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,ajaxhindi/home/getnewslistinfo.jsp,First / Prev / Next / Last links labelled,8,Fixed - verify on UAT
+SEB-91441,G6,ajaxhindi/home/getnewslistinfo.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+SEB-85696,G4,ajaxhindi/home/getnewslistinfo.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-85650,G6,boardmember/boardmember.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,boardmember/boardmember.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,boardmember/boardmember.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,boardmember/boardmember_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,boardmember/boardmember_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,boardmember/boardmember_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,boardmember/boardmember_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,boardmember/boardmember_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,boardmember/formermember.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,boardmember/formermember.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,boardmember/formermember.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,boardmember/formermember_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,boardmember/formermember_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,boardmember/formermember_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,boardmember/formermember_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,boardmember/formermember_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,broker/default_broker.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,broker/default_broker.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,broker/default_broker.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,broker/default_broker.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,broker/default_broker.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,holiday/index.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,holiday/index.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,holiday/index.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,holiday/index_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,holiday/index_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,holiday/index_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,holiday/index_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,holiday/index_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/activation.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/activation.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/cause-list.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+SEB-91441,G6,home/cause-list.jsp,Breadcrumb separator <li> role=none,2,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/cause-list.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-85682,G7,home/cause-list.jsp,Cause list date label with format,1,Fixed - verify on UAT
+SEB-85682,G7,home/cause-list.jsp,"Removed aria-label=""date"" so the visible label is used",1,Fixed - verify on UAT
+SEB-85640,G7,home/cause-list.jsp,Search label matches its visible placeholder,1,Fixed - verify on UAT
+"SEB-91412, SEB-91299",G4/G5,home/cause-list.jsp,"""info"" link: descriptive name, role=button, aria-expanded",2,Fixed - verify on UAT
+SEB-91299,G5,home/cause-list.jsp,Info panel id for aria-controls,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-list.jsp,Calendar icon link named,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-list.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,home/cause-list.jsp,Calendar note no longer relies on colour alone,2,Fixed - verify on UAT
+NCIIPC DAST-001 (related),Security,home/cause-list.jsp,entityName request value encoded in search box,1,Fixed - verify on UAT
+All groups,Assets,home/cause-list.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/cause-list_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/cause-list_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-85682,G7,home/cause-list_hindi.jsp,Cause list date label with format (Hindi),1,Fixed - verify on UAT
+SEB-85640,G7,home/cause-list_hindi.jsp,Search label matches its visible placeholder (Hindi),1,Fixed - verify on UAT
+"SEB-91412, SEB-91299",G4/G5,home/cause-list_hindi.jsp,"""info"" link: descriptive name, role=button, aria-expanded",1,Fixed - verify on UAT
+SEB-91299,G5,home/cause-list_hindi.jsp,Info panel id for aria-controls,1,Fixed - verify on UAT
+SEB-91412,G4,home/cause-list_hindi.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-list_hindi.jsp,Calendar icon link named,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-list_hindi.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,home/cause-list_hindi.jsp,Calendar note no longer relies on colour alone,1,Fixed - verify on UAT
+All groups,Assets,home/cause-list_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/cause-list_hindi_old.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/cause-list_hindi_old.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91412, SEB-91299",G4/G5,home/cause-list_hindi_old.jsp,"""info"" link: descriptive name, role=button, aria-expanded",1,Fixed - verify on UAT
+SEB-91299,G5,home/cause-list_hindi_old.jsp,Info panel id for aria-controls,1,Fixed - verify on UAT
+SEB-91412,G4,home/cause-list_hindi_old.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-list_hindi_old.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,home/cause-list_hindi_old.jsp,Calendar note no longer relies on colour alone,1,Fixed - verify on UAT
+All groups,Assets,home/cause-list_hindi_old.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/cause-list_old.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/cause-list_old.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91412, SEB-91299",G4/G5,home/cause-list_old.jsp,"""info"" link: descriptive name, role=button, aria-expanded",1,Fixed - verify on UAT
+SEB-91299,G5,home/cause-list_old.jsp,Info panel id for aria-controls,1,Fixed - verify on UAT
+SEB-91412,G4,home/cause-list_old.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-list_old.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,home/cause-list_old.jsp,Calendar note no longer relies on colour alone,1,Fixed - verify on UAT
+All groups,Assets,home/cause-list_old.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/cause-listnew_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/cause-listnew_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91412, SEB-91299",G4/G5,home/cause-listnew_hindi.jsp,"""info"" link: descriptive name, role=button, aria-expanded",1,Fixed - verify on UAT
+SEB-91299,G5,home/cause-listnew_hindi.jsp,Info panel id for aria-controls,1,Fixed - verify on UAT
+SEB-91412,G4,home/cause-listnew_hindi.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-listnew_hindi.jsp,Calendar icon link named,1,Fixed - verify on UAT
+SEB-85628,G4,home/cause-listnew_hindi.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,home/cause-listnew_hindi.jsp,Calendar note no longer relies on colour alone,1,Fixed - verify on UAT
+All groups,Assets,home/cause-listnew_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/causelist.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91412, SEB-91299",G4/G5,home/causelist.jsp,"""info"" link: descriptive name, role=button, aria-expanded",1,Fixed - verify on UAT
+SEB-91299,G5,home/causelist.jsp,Info panel id for aria-controls,1,Fixed - verify on UAT
+SEB-91412,G4,home/causelist.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-85628,G4,home/causelist.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,home/causelist.jsp,Calendar note no longer relies on colour alone,1,Fixed - verify on UAT
+All groups,Assets,home/causelist.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/createpassword.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/createpassword.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/directory-of-sebi-hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/directory-of-sebi-hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/directory-of-sebi-hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/directory-of-sebi-hindi_new.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/directory-of-sebi-hindi_new.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/directory-of-sebi-hindi_new.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/directory-of-sebi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/directory-of-sebi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/directory-of-sebi_new.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/directory-of-sebi_new.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/directory-of-sebi_new.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/edifar.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/edifar.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/edifar.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslisting.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslisting.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslisting.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslisting.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslisting.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslisting.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslisting.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslisting.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-91441,G6,home/newslisting.jsp,Breadcrumb separator <li> role=none,3,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslisting.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslisting.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslisting.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslisting.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslisting.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslisting.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslisting.jsp,"Page links: alt replaced by aria-label ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslisting.jsp,"Current page link labelled ""Page N""",1,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslisting.jsp,"Page links labelled ""Page N""",1,Fixed - verify on UAT
+SEB-87712,G1,home/newslisting.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslisting.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslisting_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslisting_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslisting_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslisting_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslisting_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslisting_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslisting_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslisting_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslisting_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslisting_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslisting_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslisting_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslisting_hindi.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslisting_hindi.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslisting_hindi.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslisting_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslisting_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslisting_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslisting_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslisting_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslisting_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingall.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingall.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingall.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingall.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingall.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingall.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingall.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingall.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingall.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingall.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingall.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingall.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingall.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingall.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingall.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingall.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingall.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingall.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingall.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingall.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingall.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingall.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingall_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingall_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingall_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingall_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingall_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingall_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingall_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingall_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingall_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingall_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingall_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingall_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingall_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingall_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingall_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingall_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingall_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingall_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingall_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingall_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingall_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingcircarchive.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingcircarchive.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingcircarchive.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingcircarchive.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingcircarchive.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingcircarchive.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingcircarchive.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingcircarchive.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingcircarchive.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingcircarchive.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingcircarchive.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingcircarchive.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingcircarchive.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingcircarchive.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingcircarchive.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingcircarchive.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingcircarchive.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingcircarchive.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingcircarchive.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingcircarchive.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingcircarchive_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingcircarchive_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingcircarchive_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingcircarchive_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingcircarchive_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingcircarchive_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingcircarchive_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingcircarchive_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingcircarchive_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingcircarchive_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingcircarchive_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingcircarchive_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingcircarchive_hindi.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingcircarchive_hindi.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingcircarchive_hindi.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingcircarchive_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingcircarchive_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingcircarchive_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingcircarchive_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingcircarchive_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingcircarchive_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistinggeneralorderarchive.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistinggeneralorderarchive.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistinggeneralorderarchive.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistinggeneralorderarchive.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistinggeneralorderarchive.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinggeneralorderarchive.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinggeneralorderarchive.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinggeneralorderarchive.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistinggeneralorderarchive.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistinggeneralorderarchive.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistinggeneralorderarchive.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistinggeneralorderarchive.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistinggeneralorderarchive.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistinggeneralorderarchive.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistinggeneralorderarchive.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistinggeneralorderarchive.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistinggeneralorderarchive.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistinggeneralorderarchive.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistinggeneralorderarchive.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistinggeneralorderarchive_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistinggeneralorderarchive_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistinggeneralorderarchive_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistinggeneralorderarchive_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistinggeneralorderarchive_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinggeneralorderarchive_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinggeneralorderarchive_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinggeneralorderarchive_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistinggeneralorderarchive_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistinggeneralorderarchive_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistinggeneralorderarchive_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistinggeneralorderarchive_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistinggeneralorderarchive_hindi.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistinggeneralorderarchive_hindi.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistinggeneralorderarchive_hindi.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistinggeneralorderarchive_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistinggeneralorderarchive_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistinggeneralorderarchive_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistinggeneralorderarchive_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistinggeneralorderarchive_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistinggeneralorderarchive_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingguidelinearchive.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingguidelinearchive.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingguidelinearchive.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingguidelinearchive.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingguidelinearchive.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingguidelinearchive.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingguidelinearchive.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingguidelinearchive.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingguidelinearchive.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingguidelinearchive.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingguidelinearchive.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingguidelinearchive.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingguidelinearchive.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingguidelinearchive.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingguidelinearchive.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingguidelinearchive.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingguidelinearchive.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingguidelinearchive.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingguidelinearchive.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingguidelinearchive_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingguidelinearchive_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingguidelinearchive_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingguidelinearchive_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingguidelinearchive_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingguidelinearchive_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingguidelinearchive_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingguidelinearchive_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingguidelinearchive_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingguidelinearchive_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingguidelinearchive_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingguidelinearchive_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingguidelinearchive_hindi.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingguidelinearchive_hindi.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingguidelinearchive_hindi.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingguidelinearchive_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingguidelinearchive_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingguidelinearchive_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingguidelinearchive_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingguidelinearchive_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingguidelinearchive_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistinglegal.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistinglegal.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistinglegal.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinglegal.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinglegal.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinglegal.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistinglegal.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistinglegal.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/newslistinglegal.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistinglegal_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistinglegal_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistinglegal_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinglegal_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinglegal_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistinglegal_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistinglegal_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistinglegal_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/newslistinglegal_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingmastercirculararchive.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmastercirculararchive.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingmastercirculararchive.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmastercirculararchive.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingmastercirculararchive.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmastercirculararchive.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmastercirculararchive.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmastercirculararchive.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingmastercirculararchive.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmastercirculararchive.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmastercirculararchive.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingmastercirculararchive.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingmastercirculararchive.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingmastercirculararchive.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmastercirculararchive.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmastercirculararchive.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmastercirculararchive.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingmastercirculararchive.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingmastercirculararchive.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingmastercirculararchive_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmastercirculararchive_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingmastercirculararchive_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmastercirculararchive_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingmastercirculararchive_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmastercirculararchive_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmastercirculararchive_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmastercirculararchive_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingmastercirculararchive_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingmastercirculararchive_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmastercirculararchive_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmastercirculararchive_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmastercirculararchive_hindi.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingmastercirculararchive_hindi.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingmastercirculararchive_hindi.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingmastercirculararchive_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmastercirculararchive_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmastercirculararchive_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmastercirculararchive_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingmastercirculararchive_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingmastercirculararchive_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingmufundraarchive.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmufundraarchive.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingmufundraarchive.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmufundraarchive.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingmufundraarchive.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmufundraarchive.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmufundraarchive.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmufundraarchive.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingmufundraarchive.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmufundraarchive.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmufundraarchive.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingmufundraarchive.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingmufundraarchive.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingmufundraarchive.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmufundraarchive.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmufundraarchive.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmufundraarchive.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingmufundraarchive.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingmufundraarchive.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingmufundraarchive_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmufundraarchive_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingmufundraarchive_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingmufundraarchive_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingmufundraarchive_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmufundraarchive_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmufundraarchive_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingmufundraarchive_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingmufundraarchive_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingmufundraarchive_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmufundraarchive_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingmufundraarchive_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingmufundraarchive_hindi.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingmufundraarchive_hindi.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingmufundraarchive_hindi.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingmufundraarchive_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmufundraarchive_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmufundraarchive_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingmufundraarchive_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingmufundraarchive_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingmufundraarchive_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingtradingarchive.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingtradingarchive.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingtradingarchive.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingtradingarchive.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingtradingarchive.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingtradingarchive.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingtradingarchive.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingtradingarchive.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingtradingarchive.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingtradingarchive.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingtradingarchive.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingtradingarchive.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingtradingarchive.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingtradingarchive.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingtradingarchive.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingtradingarchive.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingtradingarchive.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingtradingarchive.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingtradingarchive.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingtradingarchive.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-88363, SEB-88329, SEB-88321",G5,home/newslistingtradingarchive_hindi.jsp,"Menu toggle: role=button, tabindex=0, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingtradingarchive_hindi.jsp,Menu toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,home/newslistingtradingarchive_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,home/newslistingtradingarchive_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-87573, SEB-90911, SEB-86044",G6,home/newslistingtradingarchive_hindi.jsp,Left menu <nav> named after its section,1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingtradingarchive_hindi.jsp,Inner <header> not a banner landmark (role=none),2,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingtradingarchive_hindi.jsp,Inner <aside> not a complementary landmark (role=none),1,Fixed - verify on UAT
+SEB-86038,G6,home/newslistingtradingarchive_hindi.jsp,Second <nav> not a landmark (role=none),1,Fixed - verify on UAT
+SEB-85650,G6,home/newslistingtradingarchive_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/newslistingtradingarchive_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingtradingarchive_hindi.jsp,From date label with format (Hindi),1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,home/newslistingtradingarchive_hindi.jsp,To date label with format (Hindi),1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive_hindi.jsp,"Dropdown ""deptId"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive_hindi.jsp,"Dropdown ""ssid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive_hindi.jsp,"Dropdown ""smid"" labelled via title",1,Fixed - verify on UAT
+SEB-91513,G7,home/newslistingtradingarchive_hindi.jsp,"Dropdown ""intmid"" labelled via title",1,Fixed - verify on UAT
+SEB-85559,G8,home/newslistingtradingarchive_hindi.jsp,Page title: page | section | SEBI,1,Fixed - verify on UAT
+SEB-85696,G4,home/newslistingtradingarchive_hindi.jsp,"SAT ""Click Here"" link given a descriptive name",1,Fixed - verify on UAT
+SEB-87645,G1,home/newslistingtradingarchive_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingtradingarchive_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingtradingarchive_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,home/newslistingtradingarchive_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,home/newslistingtradingarchive_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,home/newslistingtradingarchive_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/notlogedin.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/notlogedin.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/notlogedin.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/notlogedin_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/notlogedin_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/notlogedin_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/pc_success.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/pc_success.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/pc_success.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/profile.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/profile.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/profile.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/profile_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/profile_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/profile_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/publiccomments.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/publiccomments.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/publiccomments.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,home/registration.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,home/registration.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,home/registration.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/CoordinatorApplication.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/CoordinatorApplication.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/CoordinatorFormSuccess.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/CoordinatorFormSuccess.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/LegalFormSuccess.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/LegalFormSuccess.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/LegalInternship.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/LegalInternship.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/RegulatorySandbox.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/RegulatorySandbox.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/RegulatorySandbox.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/RegulatorySandbox.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,other/RegulatorySandbox.jsp,From date label with format,1,Fixed - verify on UAT
+"SEB-91509, SEB-85817",G7,other/RegulatorySandbox.jsp,To date label with format,1,Fixed - verify on UAT
+SEB-87645,G1,other/RegulatorySandbox.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/RegulatorySandbox.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/RegulatorySandbox.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/RegulatorySandbox.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/RegulatorySandbox.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/RegulatorySandbox.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/YPSuccess.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/YPSuccess.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/YoungProfessional.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/YoungProfessional.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/YoungProfessional.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/YoungProfessional1.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/YoungProfessional1.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/careerdetail.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/careerdetail.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/careerdetail.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/careerdetailhindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/careerdetailhindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/careerdetailhindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cform.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cform.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91412,G4,other/cform.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,other/cform.jsp,Calendar note no longer relies on colour alone,1,Fixed - verify on UAT
+All groups,Assets,other/cform.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformnew.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformnew.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-91412,G4,other/cformnew.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+SEB-91415,G10,other/cformnew.jsp,Calendar note no longer relies on colour alone,1,Fixed - verify on UAT
+All groups,Assets,other/cformnew.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformnew1.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformnew1.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformnew1.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformnew1_law.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformnew1_law.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformnew1_law.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformnew2.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformnew2.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformnew2.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformnew_2020.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformnew_2020.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformnew_2020.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformnew_2020_success.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformnew_2020_success.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformnew_2020_success.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformnew_2024.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformnew_2024.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformnew_2024.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformsuccess.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformsuccess.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformsuccess.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformsuccessnew.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformsuccessnew.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformsuccessnew.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformsuccessnew1.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformsuccessnew1.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformsuccessnew1.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformsuccessnew1_law.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformsuccessnew1_law.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformsuccessnew1_law.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/cformsuccessnew2.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/cformsuccessnew2.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/cformsuccessnew2.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/checkResult.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/checkResult.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/checkResult.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/faq.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/faq.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/faq.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/faq.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-85628,G4,other/faq.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+All groups,Assets,other/faq.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/faq_inv.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/faq_inv.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/faq_inv.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/faq_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-85628,G4,other/faq_inv.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+All groups,Assets,other/faq_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/faqhindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/faqhindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/faqhindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/faqhindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-85628,G4,other/faqhindi.jsp,Calendar icon hidden from screen readers,1,Fixed - verify on UAT
+All groups,Assets,other/faqhindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/fmcList.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/fmcList.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/fmcList.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/funddetail-sebi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/funddetail-sebi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/funddetail-sebi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-91441,G6,other/funddetail.jsp,Breadcrumb separator <li> role=none,5,Fixed - verify on UAT
+All groups,Assets,other/funddetail.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/funddetail_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/funddetail_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/funddetail_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intermediary.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intermediary.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-91441,G6,other/intermediary.jsp,Breadcrumb separator <li> role=none,2,Fixed - verify on UAT
+SEB-87645,G1,other/intermediary.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intermediary.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intermediary.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intermediary.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intermediary.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intermediary.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intermediary_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intermediary_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/intermediary_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/intermediary_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/intermediary_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intermediary_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intermediary_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intermediary_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intermediary_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intermediary_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intmd.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intmd.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/intmd.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/intmd.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/intmd.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmd.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmd.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmd.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intmd.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intmd.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intmfpi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intmfpi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/intmfpi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/intmfpi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/intmfpi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intmfpi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intmfpi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intmfpi_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intmfpi_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/intmfpi_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/intmfpi_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/intmfpi_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intmfpi_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intmfpi_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intmfpi_inv.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intmfpi_inv.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/intmfpi_inv.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/intmfpi_inv.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi_inv.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi_inv.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpi_inv.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intmfpi_inv.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intmfpi_inv.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intmfpifilter.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intmfpifilter.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/intmfpifilter.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/intmfpifilter.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/intmfpifilter.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpifilter.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpifilter.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpifilter.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intmfpifilter.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intmfpifilter.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/intmfpifilter_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/intmfpifilter_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/intmfpifilter_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/intmfpifilter_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/intmfpifilter_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpifilter_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpifilter_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/intmfpifilter_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/intmfpifilter_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/intmfpifilter_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mfd.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mfd.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mfd.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mfd_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mfd_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mfd_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mfdtrends.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mfdtrends.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mfdtrends.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mfdtrends_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mfdtrends_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mfdtrends_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mutualfund-sebi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mutualfund-sebi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-91441,G6,other/mutualfund.jsp,Breadcrumb separator <li> role=none,3,Fixed - verify on UAT
+All groups,Assets,other/mutualfund.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mutualfund_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mutualfund_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mutualfund_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mutualfunddetails-sebi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mutualfunddetails-sebi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mutualfunddetails-sebi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-91441,G6,other/mutualfunddetails.jsp,Breadcrumb separator <li> role=none,4,Fixed - verify on UAT
+All groups,Assets,other/mutualfunddetails.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mutualfunddetails_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mutualfunddetails_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mutualfunddetails_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mutualfunds.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mutualfunds.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mutualfunds.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/mutualfunds_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/mutualfunds_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/mutualfunds_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/pmr.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/pmr.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/pmr.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/pmr.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/pmr.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/pmr2021.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/pmr2021.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/pmr2021.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/pmr2021.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/pmr2021.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/pmr2021phase2.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/pmr2021phase2.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/pmr2021phase2.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/pmr2021phase2.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/pmr2021phase2.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/pmr2024v3.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/pmr2024v3.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/pmr2024v3.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/pmr2024v3.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/pmr2024v3.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/pmr_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/pmr_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/pmr_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/pmr_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/pmr_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/processing.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/processing.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/processing.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/processing.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/processing.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/processing.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/processing.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/processing.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/processing.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/processing.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/processing_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/processing_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/processing_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/processing_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+SEB-87645,G1,other/processing_hindi.jsp,Pagination marked as a named navigation region,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/processing_hindi.jsp,Current page marked aria-current,2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/processing_hindi.jsp,"Current page link labelled ""Page N""",2,Fixed - verify on UAT
+"SEB-87712, SEB-88397",G1,other/processing_hindi.jsp,"Page links labelled ""Page N""",2,Fixed - verify on UAT
+SEB-87712,G1,other/processing_hindi.jsp,First / Prev / Next / Last links labelled,4,Fixed - verify on UAT
+All groups,Assets,other/processing_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-91412,G4,other/propertyVerification.jsp,Info icon hidden from screen readers,1,Fixed - verify on UAT
+All groups,Assets,other/propertyVerification.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/recgintm.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/recgintm.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/recgintm.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/recgintm.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/recgintm.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-87437, SEB-85704, SEB-88322",G5,other/recgintm_hindi.jsp,"Search toggle: role=button, aria-expanded, aria-controls",1,Fixed - verify on UAT
+SEB-86188,G5,other/recgintm_hindi.jsp,Search toggle arrow hidden from screen readers,1,Fixed - verify on UAT
+SEB-85650,G6,other/recgintm_hindi.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/recgintm_hindi.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/recgintm_hindi.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,other/recognised.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,other/recognised.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,other/recognised.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,publiccomment/pc_error.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,publiccomment/pc_error.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,publiccomment/pc_error.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,publiccomment/pc_success.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,publiccomment/pc_success.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,publiccomment/pc_success.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,publiccomment/publiccomments.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,publiccomment/publiccomments.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,publiccomment/publiccomments.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,publiccommentv2/pc_error.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,publiccommentv2/pc_error.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,publiccommentv2/pc_error.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,publiccommentv2/pc_success.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,publiccommentv2/pc_success.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,publiccommentv2/pc_success.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+SEB-85650,G6,publiccommentv2/publiccomments.jsp,"Breadcrumb <nav> named ""Breadcrumb""",1,Fixed - verify on UAT
+"SEB-85626, SEB-85636",G6,publiccommentv2/publiccomments.jsp,Main content marked as main landmark,1,Fixed - verify on UAT
+All groups,Assets,publiccommentv2/publiccomments.jsp,Loads css/a11y-fixes.css and js/a11y-fixes.js,1,Fixed - verify on UAT
+"SEB-91638, SEB-88346",Assets,index.html,"Home page loads css/a11y-fixes.css and js/a11y-fixes.js (focus ring, ticker pause)",1,Fixed - verify on UAT
+All groups,Assets,js/a11y-fixes.js,"NEW: keyboard for link-buttons, aria-expanded sync, result count live region, focus after paging, pagination labels fallback, breadcrumb separators, ticker Pause/Play, calendar Hearing/Holiday text",1,Fixed - verify on UAT
+G9 issues,Assets,css/a11y-fixes.css,"NEW: focus ring 3:1, menu text contrast, calendar text black, date fields not display:table, reflow at 320 px, ticker button",1,Fixed - verify on UAT
