@@ -54,6 +54,62 @@
         }
         return b.toString();
     }
+    /** Titles stored with HTML (e.g. "DRHP <br><a href='...pdf' style=color:#000000>Abridged Prospectus</a>"):
+        keep <br>, <b>, <strong>, <i>, <em>, <u>, <sup>, <sub>, <p>, <span> and safe <a href>; encode everything else. */
+    private static final java.util.regex.Pattern XSS_TAG =
+        java.util.regex.Pattern.compile("<(/?)([a-zA-Z][a-zA-Z0-9]*)([^<>]*)>");
+    private static final java.util.regex.Pattern XSS_HREF =
+        java.util.regex.Pattern.compile("\\bhref\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\s>]+))", java.util.regex.Pattern.CASE_INSENSITIVE);
+    private static final java.util.regex.Pattern XSS_STYLE =
+        java.util.regex.Pattern.compile("\\bstyle\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\s>]+))", java.util.regex.Pattern.CASE_INSENSITIVE);
+    private static final java.util.regex.Pattern XSS_SAFE_STYLE =
+        java.util.regex.Pattern.compile("^\\s*color\\s*:\\s*(#[0-9a-fA-F]{3,6}|[a-zA-Z]{3,20})\\s*;?\\s*$");
+    private static String xssAttrVal(java.util.regex.Pattern p, String attrs) {
+        java.util.regex.Matcher m = p.matcher(attrs);
+        if (!m.find()) return null;
+        return m.group(1) != null ? m.group(1) : (m.group(2) != null ? m.group(2) : m.group(3));
+    }
+    private static String xssHtml(String s) {
+        if (s == null) return "";
+        StringBuilder b = new StringBuilder(s.length() + 32);
+        java.util.regex.Matcher m = XSS_TAG.matcher(s);
+        int last = 0, openA = 0;
+        while (m.find()) {
+            b.append(xssEnc(s.substring(last, m.start())));
+            boolean close = m.group(1).length() > 0;
+            String name = m.group(2).toLowerCase();
+            String attrs = m.group(3);
+            if (name.equals("br")) {
+                b.append("<br/>");
+            } else if (name.equals("b") || name.equals("strong") || name.equals("i") || name.equals("em") || name.equals("u")
+                    || name.equals("sup") || name.equals("sub") || name.equals("p") || name.equals("span")) {
+                b.append(close ? "</" + name + ">" : "<" + name + ">");
+            } else if (name.equals("a")) {
+                if (close) {
+                    if (openA > 0) { b.append("</a>"); openA--; }
+                } else {
+                    String href = xssAttrVal(XSS_HREF, attrs);
+                    String style = xssAttrVal(XSS_STYLE, attrs);
+                    b.append("<a href='").append(xssUrl(href)).append("'");
+                    if (style != null && XSS_SAFE_STYLE.matcher(style).matches()) b.append(" style='").append(xssEnc(style.trim())).append("'");
+                    if (attrs.toLowerCase().indexOf("_blank") != -1) b.append(" target='_blank' rel='noopener'");
+                    b.append(">");
+                    openA++;
+                }
+            } else {
+                b.append(xssEnc(m.group(0)));
+            }
+            last = m.end();
+        }
+        b.append(xssEnc(s.substring(last)));
+        while (openA-- > 0) b.append("</a>");
+        return b.toString();
+    }
+    /** Plain text of a title (tags removed), encoded, for title="..." attributes. */
+    private static String xssText(String s) {
+        if (s == null) return "";
+        return xssEnc(s.replaceAll("<[^>]*>", " ").replaceAll("\\s+", " ").trim());
+    }
 %>
 <jsp:useBean id="department" class="com.web.sebiweb.department.Department" scope="page"/>
 <%
@@ -241,7 +297,7 @@ try
                 if (info != null)
                 {
                     name = info.getName() != null ? info.getName() : "";
-                    title = xssEnc(info.getTitle());
+                    title = xssHtml(info.getTitle());
                     reportDate = (info.getReportDate() != null ? info.getReportDate() : "").intern();
                     int exists = -1;
                     if(info.getUrl().indexOf("http") != -1)
@@ -253,7 +309,7 @@ try
                     str.append("<tr role='row' class='odd'>");
                     str.append("<td>"+reportDate+"</td>");
                     str.append("<td>"+ name +"</td>");
-                    str.append("<td><a href='"+ (url) +"' title='"+ title +"' class='points' target='_blank'>"+title+"</a></td>");
+                    str.append("<td><a href='"+ (url) +"' title='"+xssText(info.getTitle())+"' class='points' target='_blank'>"+title+"</a></td>");
                     str.append("</tr>");
                 }
                 info = null;

@@ -60,7 +60,7 @@ try
     <head>
         <meta charset="utf-8"/>
         <%@page pageEncoding="UTF-8" %>
-        <title><%= (subSectMenuName != null && !subSectMenuName.equals("")) ? subSectMenuName + " | " : "" %><%=subSectName%> | <%=sectName%> | SEBI</title>
+        <title>SEBI | <%=subSectName%></title>
         <meta http-equiv="X-UA-Compatible" content="IE=11,chrome=1">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="lang" content="en" />
@@ -189,14 +189,14 @@ try
                                 </c:when>
                                 <c:otherwise>
                                     <div class="date_picker_area">
-                                        <span class="fr_date"><label for="fromDate">From Date (DD-MM-YYYY):</label></span>
+                                        <span class="fr_date"><label for="fromDate">Date<span class="a11y-sr-only"> from (DD-MM-YYYY)</span> :</label></span>
                                         <div class="input-group date from_date">
                                             <html:text property="fromDate" styleId="fromDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">
                                                  document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY');
                                             </script>                                            
                                         </div>
-                                        <span class="to_date"><label for="toDate">To Date (DD-MM-YYYY)</label></span>
+                                        <span class="to_date"><label for="toDate">To<span class="a11y-sr-only"> date (DD-MM-YYYY)</span></label></span>
                                         <div class="input-group date from_date">
                                             <html:text property="toDate" styleId="toDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">

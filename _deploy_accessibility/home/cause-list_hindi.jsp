@@ -86,7 +86,7 @@ try
                             </div>
                             <div class="main_full">
                                 <div class="date_section">
-                                    <div class="date_name"><label for="date">तारीख (DD-MM-YYYY):</label></div>
+                                    <div class="date_name"><label for="date">तारीख<span class="a11y-sr-only"> (DD-MM-YYYY)</span> :</label></div>
                                     <div style="float: left;">
                                         <input type="text" class="search_keyword" placeholder="DD-MM-YYYY" name="date" id="date" value="<%=dateindex%>" />
                                     </div>
@@ -98,7 +98,7 @@ try
                                             <div class="main_full">
                                                 <div class="alert-success">
                                                     <span class="selected"></span>
-                                                    <strong>&#9679; (हरा) वाली तारीखों पर एक या अधिक सुनवाई है। &#10005; (गुलाबी) वाली तारीखें अवकाश हैं।</strong>
+                                                    <strong>Dates highlighted in green means that there are one or more hearings on that date.</strong>
                                                 </div>
                                             </div>
                                         </div>

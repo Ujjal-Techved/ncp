@@ -24,10 +24,9 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus, [tabindex]:foc
 /* Calendar dates: black text on green / salmon (9.6:1, 8.1:1) + symbol (SEB-91275, SEB-91415) */
 #caldiv .a11y-hearing, #caldiv .a11y-holiday,
 #caldiv .a11y-hearing a, #caldiv .a11y-holiday a { color: #000000 !important; font-weight: bold; }
-#caldiv .a11y-cal-mark { font-size: 0.7em; margin-left: 2px; }
 
 /* Orders of SAT: date fields no longer laid out as a table (SEB-88081) */
-.date_picker_area .input-group { display: block !important; }
+.date_picker_area .input-group { display: inline-flex !important; vertical-align: middle; }
 .date_picker_area .input-group .form-control { display: block !important; }
 
 /* Reflow at 320 CSS px: share bar wraps under the heading (SEB-84839) */
@@ -42,10 +41,12 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus, [tabindex]:foc
 /* Scrolling notices: Pause / Play button (SEB-88346) */
 .header-marquee { position: relative; }
 .a11y-marquee-toggle {
-    float: left; margin: 2px 8px 2px 4px; padding: 2px 10px;
-    font-size: 12px; line-height: 18px; color: #FFFFFF; background: #255379;
-    border: 1px solid #FFFFFF; border-radius: 3px; cursor: pointer; position: relative; z-index: 2;
+    /* off-screen until it receives keyboard focus, so the visible page is unchanged */
+    position: absolute; left: -9999px; top: 0; z-index: 10;
+    padding: 2px 10px; font-size: 12px; line-height: 18px;
+    color: #FFFFFF; background: #255379; border: 1px solid #FFFFFF; border-radius: 3px; cursor: pointer;
 }
+.a11y-marquee-toggle:focus { left: 4px; }
 .a11y-paused *, .a11y-paused { animation-play-state: paused !important; -webkit-animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) {
     .header-marquee * { animation-play-state: paused !important; }

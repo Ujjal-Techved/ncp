@@ -9,8 +9,8 @@
  *  4. Focus kept on the page link after paging             (SEB-91522)
  *  5. Pagination: landmark, "Page N", current page         (SEB-87645, 87712, 88397) - fallback for any list not patched server side
  *  6. Breadcrumb "»" separators hidden from screen readers (SEB-91441)
- *  7. Pause / Play button for the scrolling notices        (SEB-88346)
- *  8. Calendar: "Hearing" / "Holiday" text + symbol        (SEB-91415, 91275)
+ *  7. Pause / Play button for scrolling notices, shown only on keyboard focus (SEB-88346)
+ *  8. Calendar: hidden "Hearing" / "Holiday" text for screen readers  (SEB-91415)
  */
 (function () {
     'use strict';
@@ -158,15 +158,10 @@
             if (!kind) { return; }
             cell.setAttribute('data-a11y', kind);
             cell.classList.add('a11y-' + kind);
-            var mark = document.createElement('span');
-            mark.setAttribute('aria-hidden', 'true');
-            mark.className = 'a11y-cal-mark';
-            mark.textContent = kind === 'hearing' ? '●' : '✕';
             var sr = document.createElement('span');
             sr.className = 'a11y-sr-only';
             sr.textContent = kind === 'hearing' ? T.hearing : T.holiday;
-            cell.appendChild(mark);
-            cell.appendChild(sr);
+            cell.appendChild(sr);   /* screen-reader text only: visible content unchanged */
         });
     }
 

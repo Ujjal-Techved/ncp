@@ -100,7 +100,7 @@ try
                                             <div class="main_full">
                                                 <div class="alert-success">
                                                     <span class="selected"></span>
-                                                    <strong>&#9679; (हरा) वाली तारीखों पर एक या अधिक सुनवाई है। &#10005; (गुलाबी) वाली तारीखें अवकाश हैं।</strong>
+                                                    <strong>Dates highlighted in green means that there are one or more hearings on that date.</strong>
                                                 </div>
                                             </div>
                                         </div>

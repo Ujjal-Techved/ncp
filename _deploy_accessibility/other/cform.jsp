@@ -272,7 +272,7 @@ try
                                                         <div class="main_full">
                                                             <div class="alert-success">
                                                                 <span class="selected"></span>
-                                                                <strong>Dates marked &#9679; (green) have one or more hearings. Dates marked &#10005; (salmon) are holidays.</strong>
+                                                                <strong>Dates highlighted in green means that there are one or more hearings on that date.</strong>
                                                             </div>
                                                         </div>
                                                     </div>

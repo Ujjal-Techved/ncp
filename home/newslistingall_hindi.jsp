@@ -163,14 +163,14 @@ try
                                         </script>
                                     </div>
                                     <div class="date_picker_area">
-                                        <span class="fr_date"><label for="fromDate">तारीख से (DD-MM-YYYY):</label> </span>
+                                        <span class="fr_date"><label for="fromDate">तारीख<span class="a11y-sr-only"> से (DD-MM-YYYY)</span> :</label> </span>
                                         <div class="input-group date from_date">
                                             <html:text property="fromDate" styleId="fromDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">
                                                  document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY');
                                             </script>                                            
                                         </div>
-                                        <span class="to_date"><label for="toDate">तारीख तक (DD-MM-YYYY)</label></span>
+                                        <span class="to_date"><label for="toDate"> - <span class="a11y-sr-only">तारीख तक (DD-MM-YYYY)</span></label></span>
                                         <div class="input-group date from_date">
                                             <html:text property="toDate" styleId="toDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">
