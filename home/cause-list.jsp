@@ -151,9 +151,9 @@ try
                             </div>
                         </div>
                     </div>
-                    <div class="date_name"><label for="date">Date<span class="a11y-sr-only"> (DD-MM-YYYY)</span> :</label></div>
+                    <div class="date_name"><label for="date">Date :</label></div>
                     <div style="float: left;">
-                        <input type="text" class="search_keyword" placeholder="DD-MM-YYYY" name="date" id="date" value="<%=dateindex%>" />
+                        <input type="text" class="search_keyword" placeholder="DD-MM-YYYY" aria-label="Date (DD-MM-YYYY)" name="date" id="date" value="<%=dateindex%>" />
                     </div>
                     <a href="javascript: calFormNew('0','0','0', '0');" aria-label="Select date" style="margin-left: 10px;margin-right: 10px;float: left;line-height: 25px;"><em class="fa fa-calendar" aria-hidden="true"></em></a>
                     <div id="caldiv" style="margin-top: 30px;width: 270px;position: absolute;z-index:10000;"></div>

@@ -198,18 +198,18 @@ try
                                 </c:when>
                                 <c:otherwise>
                                     <div class="date_picker_area">
-                                        <span class="fr_date"><label for="fromDate">तारीख<span class="a11y-sr-only"> से (DD-MM-YYYY)</span> :</label></span>
+                                        <span class="fr_date"><label for="fromDate"> तारीख :</label></span>
                                         <div class="input-group date from_date">
                                             <html:text property="fromDate" styleId="fromDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">
-                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY');
+                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('fromDate').setAttribute('aria-label', 'तारीख से (DD-MM-YYYY)');
                                             </script>
                                         </div>
-                                        <span class="to_date"><label for="toDate"> - <span class="a11y-sr-only">तारीख तक (DD-MM-YYYY)</span></label></span>
+                                        <span class="to_date"><label for="toDate"> - </label></span>
                                         <div class="input-group date from_date">
                                             <html:text property="toDate" styleId="toDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">
-                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY');
+                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('toDate').setAttribute('aria-label', 'तारीख तक (DD-MM-YYYY)');
                                             </script>
                                         </div>
                                     </div>

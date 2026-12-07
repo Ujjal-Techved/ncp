@@ -120,18 +120,18 @@ try
                                     <input class="search_keyword" id="search" name="search" placeholder="Search by Applicant Name" onkeypress='javascript: searchValueKey(event);' type="text">
                                 </div>
                                 <div class="date_picker_area">
-                                        <span class="fr_date"><label for="fromDate">Date<span class="a11y-sr-only"> from (DD-MM-YYYY)</span> :</label></span>
+                                        <span class="fr_date"><label for="fromDate">Date :</label></span>
                                         <div class="input-group date from_date">
                                             <input type="text" name="fromDate" maxlength="10" value="" style="width:100% !important;" class="form-control input_date input-group-addon" id="fromDate" placeholder="DD-MM-YYYY" tabindex="204">
                                             <script type="text/javascript">
-                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY');
+                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('fromDate').setAttribute('aria-label', 'From Date (DD-MM-YYYY)');
                                             </script>                                            
                                         </div>
-                                        <span class="to_date"><label for="toDate">To<span class="a11y-sr-only"> date (DD-MM-YYYY)</span></label></span>
+                                        <span class="to_date"><label for="toDate">To</label></span>
                                         <div class="input-group date from_date">
                                             <input type="text" name="toDate" maxlength="10" value="" style="width:100% !important;" class="form-control input_date input-group-addon" id="toDate" placeholder="DD-MM-YYYY" tabindex="205">
                                             <script type="text/javascript">
-                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY');
+                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('toDate').setAttribute('aria-label', 'To Date (DD-MM-YYYY)');
                                             </script>
                                         </div>
                                     </div>

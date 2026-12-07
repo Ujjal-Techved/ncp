@@ -187,18 +187,18 @@ try
                                 </c:when>
                                 <c:otherwise>
                                     <div class="date_picker_area">
-                                        <span class="fr_date"><label for="fromDate">Date<span class="a11y-sr-only"> from (DD-MM-YYYY)</span> :</label></span>
+                                        <span class="fr_date"><label for="fromDate">Date :</label></span>
                                         <div class="input-group date from_date">
                                             <html:text property="fromDate" styleId="fromDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">
-                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY');
+                                                 document.getElementById('fromDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('fromDate').setAttribute('aria-label', 'From Date (DD-MM-YYYY)');
                                             </script>                                            
                                         </div>
-                                        <span class="to_date"><label for="toDate">To<span class="a11y-sr-only"> date (DD-MM-YYYY)</span></label></span>
+                                        <span class="to_date"><label for="toDate">To</label></span>
                                         <div class="input-group date from_date">
                                             <html:text property="toDate" styleId="toDate" maxlength="10" style ="width:100% !important;" styleClass="form-control input_date input-group-addon"/>
                                             <script type="text/javascript">
-                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY');
+                                                 document.getElementById('toDate').setAttribute('placeholder', 'DD-MM-YYYY'); document.getElementById('toDate').setAttribute('aria-label', 'To Date (DD-MM-YYYY)');
                                             </script>
                                         </div>
                                     </div>
