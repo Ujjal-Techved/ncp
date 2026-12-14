@@ -72,7 +72,7 @@ try
                             <h1 style="padding-top: 25px;">Cause List</h1>
                             <div class="accordion_container">
                                 <div class="border_view">
-                                <div class="cause_head">
+                                <div class="cause_head" role="heading" aria-level="2">
                                     <strong>Hearing for WTMs and Enquiry / Adjudication Officers</strong>
                                 </div>                                
                                 </div>

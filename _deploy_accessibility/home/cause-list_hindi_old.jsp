@@ -81,7 +81,7 @@ try
                             </div>
                             <div class="accordion_container">
                                 <div class="border_view">
-                                <div class="cause_head">
+                                <div class="cause_head" role="heading" aria-level="2">
                                     <strong>पूर्णकालिक सदस्यों और जाँच / न्यायनिर्णायक अधिकारियों के समक्ष सुनवाई</strong>
                                 </div>                                
                                 </div>

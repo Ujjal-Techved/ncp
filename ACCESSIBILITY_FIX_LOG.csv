@@ -1119,3 +1119,13 @@ SEB-88081,G7,css/a11y-fixes.css,"Date fields: inline-flex instead of block, keep
 "SEB-85559, SEB-91415, SEB-85682",G7/G8/G10,home/newslistingtradingarchive_hindi.jsp,"REVERTED visible content per instruction: original <title>, original calendar note text; date format kept only as screen-reader text",1,Content unchanged
 "SEB-85559, SEB-91415, SEB-85682",G7/G8/G10,other/cform.jsp,"REVERTED visible content per instruction: original <title>, original calendar note text; date format kept only as screen-reader text",1,Content unchanged
 "SEB-85559, SEB-91415, SEB-85682",G7/G8/G10,other/cformnew.jsp,"REVERTED visible content per instruction: original <title>, original calendar note text; date format kept only as screen-reader text",1,Content unchanged
+SEB-87785,G6,home/cause-list.jsp,cause_head div given role=heading aria-level=2 (no visual change),1,Fixed - verify on UAT
+SEB-87785,G6,home/cause-list_hindi.jsp,cause_head div given role=heading aria-level=2 (no visual change),1,Fixed - verify on UAT
+SEB-87785,G6,home/cause-list_hindi_old.jsp,cause_head div given role=heading aria-level=2 (no visual change),1,Fixed - verify on UAT
+SEB-87785,G6,home/cause-list_old.jsp,cause_head div given role=heading aria-level=2 (no visual change),1,Fixed - verify on UAT
+SEB-87785,G6,home/cause-listnew_hindi.jsp,cause_head div given role=heading aria-level=2 (no visual change),1,Fixed - verify on UAT
+SEB-87785,G6,home/causelist.jsp,cause_head div given role=heading aria-level=2 (no visual change),1,Fixed - verify on UAT
+"SEB-84821, SEB-84758",G4/G5,other/intermediary.jsp,"Email/Fees icon links: role=button, tabindex=0, aria-label ""Email - <title>""",1,Fixed - verify on UAT
+"SEB-84821, SEB-84758",G4/G5,other/intermediary_hindi.jsp,"Email/Fees icon links: role=button, tabindex=0, aria-label ""Email - <title>""",1,Fixed - verify on UAT
+"SEB-84821, SEB-84758",G4/G5,ajax/other/getintermediaryinfo.jsp,"Email/Fees icon links: role=button, tabindex=0, aria-label ""Email - <title>""",1,Fixed - verify on UAT
+"SEB-84821, SEB-84758",G4/G5,ajaxhindi/other/getintermediaryinfo.jsp,"Email/Fees icon links: role=button, tabindex=0, aria-label ""Email - <title>""",1,Fixed - verify on UAT

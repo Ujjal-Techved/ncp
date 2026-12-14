@@ -6,6 +6,14 @@
 <%@taglib uri="/WEB-INF/c.tld" prefix="c"  %>
 <%@taglib uri="/WEB-INF/fmt.tld" prefix="fmt" %>
 <%@page import="com.web.sebiweb.other.OtherInfo" %>
+<%!
+    /* Accessibility: plain-text, attribute-safe label from a title (tags removed, encoded). */
+    private static String a11yLabel(String s) {
+        if (s == null) return "";
+        s = s.replaceAll("<[^>]*>", " ").replaceAll("\\s+", " ").trim();
+        return s.replaceAll("&(?![a-zA-Z][a-zA-Z0-9]*;|#[0-9]+;|#[xX][0-9a-fA-F]+;)", "&amp;").replace("\"", "&quot;").replace("'", "&#39;").replace("<", "&lt;").replace(">", "&gt;");
+    }
+%>
 <jsp:useBean id="other" class="com.web.sebiweb.other.Other" scope="page"/>
 <!DOCTYPE html>
 <html lang="hi">
@@ -269,8 +277,8 @@ try
 %>
 
                                                         <td class="email-icon">
-                                                            <a onclick="javascript: showfees('<%= info.getId() %>','<%= info.getTitle()%>')" title="fees" data-toggle='modal' data-target='#myModal' style="cursor: pointer;">
-                                                                <i class="fa fa-rupee"></i>
+                                                            <a role="button" tabindex="0" aria-label="शुल्क - <%= a11yLabel(info.getTitle()) %>" onclick="javascript: showfees('<%= info.getId() %>','<%= info.getTitle()%>')" title="fees" data-toggle='modal' data-target='#myModal' style="cursor: pointer;">
+                                                                <i class="fa fa-rupee" aria-hidden="true"></i>
                                                             </a>
                                                         </td>
                                                         <%-- <td><%= info.getFees() != null ? info.getFees() : "" %></td> --%>
@@ -285,7 +293,7 @@ try
                                                     }
 %>
                                                     <td class="email-icon">
-                                                        <a onclick="javascript: sharemethod('4', '<%= viewPath+file %>', '', '23', '<%= info.getId() %>')" data-toggle="modal" data-target="#mailModal" style='cursor: pointer;'>
+                                                        <a role="button" tabindex="0" aria-label="ईमेल - <%= a11yLabel(info.getTitle()) %>" onclick="javascript: sharemethod('4', '<%= viewPath+file %>', '', '23', '<%= info.getId() %>')" data-toggle="modal" data-target="#mailModal" style='cursor: pointer;'>
                                                            <i class="fa fa-envelope-o" aria-hidden="true"></i>
                                                         </a>
                                                     </td>
