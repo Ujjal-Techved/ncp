@@ -51,3 +51,8 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus, [tabindex]:foc
 @media (prefers-reduced-motion: reduce) {
     .header-marquee * { animation-play-state: paused !important; }
 }
+
+/* Share icons: same colours as the static-page fix in styles.css (SEB-90543, SEB-88355, SEB-84823)
+   "Share" #FE8909 -> #CE7E00 (3.2:1 on white), "Share with Friends" #32C5D2 -> #0796A3 (3.6:1 on white) */
+.fshare { color: #CE7E00 !important; }
+.fe     { color: #0796A3 !important; }

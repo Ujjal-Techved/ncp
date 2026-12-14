@@ -1129,3 +1129,4 @@ SEB-87785,G6,home/causelist.jsp,cause_head div given role=heading aria-level=2 (
 "SEB-84821, SEB-84758",G4/G5,other/intermediary_hindi.jsp,"Email/Fees icon links: role=button, tabindex=0, aria-label ""Email - <title>""",1,Fixed - verify on UAT
 "SEB-84821, SEB-84758",G4/G5,ajax/other/getintermediaryinfo.jsp,"Email/Fees icon links: role=button, tabindex=0, aria-label ""Email - <title>""",1,Fixed - verify on UAT
 "SEB-84821, SEB-84758",G4/G5,ajaxhindi/other/getintermediaryinfo.jsp,"Email/Fees icon links: role=button, tabindex=0, aria-label ""Email - <title>""",1,Fixed - verify on UAT
+"SEB-90543, SEB-88355, SEB-84823",G9,css/a11y-fixes.css,"Share icon colours .fshare #CE7E00, .fe #0796A3 on JSP pages (same as styles.css fix)",1,Fixed - verify on UAT
