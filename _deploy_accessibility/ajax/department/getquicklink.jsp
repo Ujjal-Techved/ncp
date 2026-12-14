@@ -137,7 +137,7 @@ try
                         title = xssHtml(info.getTitle());
                         targetUrl = info.getFile() != null ? info.getFile() : "";
                         if(!targetUrl.equals(""))
-                            sb.append("<li><a href='"+(websitePath+targetUrl)+"' title='"+xssText(info.getTitle())+"' target='_blank'>"+ title +"</a></li>");
+                            sb.append("<li><a href='"+xssUrl(websitePath+targetUrl)+"' title='"+xssText(info.getTitle())+"' target='_blank'>"+ title +"</a></li>");
                     }
                     info = null;
                 }

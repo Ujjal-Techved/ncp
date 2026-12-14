@@ -152,7 +152,7 @@
                         {
                             count++;
                             subsecname = sname;
-                            sb.append("<h6 class=\"new-sub-head\">"+(sname)+"</h6>");
+                            sb.append("<h6 class=\"new-sub-head\">"+xssHtml(sname)+"</h6>");
                             sb.append("<ul>");
                         }                        
                         String title = xssHtml(info.getTitle());                                                
@@ -210,8 +210,8 @@
 					sb.append("</div>");
 					sb.append("<div class=\"modal-body mod_body\">");
 						sb.append("<div class=\"date_area\">");
-							sb.append("<div class=\"date_left new-head\">"+(reportDate)+"</div>");
-							sb.append("<div class=\"order new-head\">"+(subSection)+"</div>");
+							sb.append("<div class=\"date_left new-head\">"+xssEnc(reportDate)+"</div>");
+							sb.append("<div class=\"order new-head\">"+xssEnc(subSection)+"</div>");
 						sb.append("</div>");
 						sb.append("<div class=\"head_title\"><h1>"+(title)+"</h1></div>");
 						sb.append("<div class=\"text_keyword\">");
@@ -240,7 +240,7 @@
                                 }
 							sb.append("</table>");
 						sb.append("</div>");
-						sb.append("<div class=\"go_to\"><a href=\""+(websitePath+url)+"\" class=\"click-link\"><strong>आर्टिकल पर जाएं</strong></a></div>");
+						sb.append("<div class=\"go_to\"><a href=\""+xssUrl(websitePath+url)+"\" class=\"click-link\"><strong>आर्टिकल पर जाएं</strong></a></div>");
 					sb.append("</div>");
 				sb.append("</div>");
 				sb.append("</div>");

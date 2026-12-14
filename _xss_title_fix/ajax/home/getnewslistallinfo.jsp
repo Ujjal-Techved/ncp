@@ -325,10 +325,10 @@ try
                         else
                             url = websitePath+folderName;
                         str.append("<tr role='row' class='odd'>");
-                        str.append("<td>"+reportDate+"</td>");
+                        str.append("<td>"+xssEnc(reportDate)+"</td>");
                         str.append("<td>");
                         if(name != null && !name.equals(""))
-                            str.append(name);
+                            str.append(xssHtml(name));
                         else
                             str.append("Others");
                         str.append("</td>");

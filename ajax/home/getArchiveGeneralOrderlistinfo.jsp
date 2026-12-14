@@ -366,7 +366,7 @@ try
                         else
                             url = websitePath+folderName;
                         str.append("<tr role='row' class='odd'>");
-                        str.append("<td>"+reportDate+"</td>");
+                        str.append("<td>"+xssEnc(reportDate)+"</td>");
                         if(ssid == 23)
                             str.append("<th>"+prno+"</th>");
                         if(info.getSubsectionId() != 24)

@@ -292,9 +292,9 @@ try
                     chk = 1;
                 if (info != null)
                 {
-                    name = info.getName() != null ? info.getName() : "";
+                    name = xssHtml(info.getName());
                     title = xssHtml(info.getTitle());
-                    reportDate = (info.getReportDate() != null ? info.getReportDate() : "").intern();
+                    reportDate = xssEnc(info.getReportDate());
                     int exists = -1;
                     if(info.getUrl().indexOf("http") != -1)
                         exists = info.getUrl().indexOf("http");
@@ -303,9 +303,9 @@ try
                     else
                         url = websitePath+info.getUrl();
                     str.append("<tr role='row' class='odd'>");
-                    str.append("<td>"+reportDate+"</td>");
-                    str.append("<td>"+ name +"</td>");
-                    str.append("<td><a href='"+ (websitePath+info.getUrl()) +"' title='"+xssText(info.getTitle())+"' class='points' target='_blank'>"+title+"</a></td>");
+                    str.append("<td>"+xssEnc(reportDate)+"</td>");
+                    str.append("<td>"+xssHtml(name)+"</td>");
+                    str.append("<td><a href='"+ xssUrl(websitePath+info.getUrl()) +"' title='"+xssText(info.getTitle())+"' class='points' target='_blank'>"+title+"</a></td>");
                     str.append("</tr>");
                 }
                 info = null;

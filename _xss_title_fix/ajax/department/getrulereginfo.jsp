@@ -294,21 +294,21 @@ try
                     title = xssHtml(info.getTitle());
                     reportDate = (info.getReportDate() != null ? info.getReportDate() : "").intern();
                     str.append("<tr role='row' class='odd'>");
-                    str.append("<td>"+reportDate+"</td>");
-                    str.append("<td>"+ name +"</td>");
+                    str.append("<td>"+xssEnc(reportDate)+"</td>");
+                    str.append("<td>"+xssHtml(name)+"</td>");
                     str.append("<td>"+title+"</td>");
     /*                str.append("<li>");
                     if(!reportDate.equals(""))
                     {
                         str.append("<div class='dept-article'>");
-                        str.append("<h6 class='new-head_2'>"+ reportDate+"</h6></div>");
+                        str.append("<h6 class='new-head_2'>"+xssEnc(reportDate)+"</h6></div>");
                     }
                     if(!name.equals(""))
                     {
-                        str.append("<div class='dept-para'><strong>"+ name +"</strong></div>");
+                        str.append("<div class='dept-para'><strong>"+xssHtml(name)+"</strong></div>");
                     }
                     str.append("</li>");
-                    str.append("<li><div class='feature-item-para clearfix'><h5><a href='"+ (websitePath+info.getUrl()) +"' title='"+xssText(info.getTitle())+"' class='points' target='_blank'> "+title+"</a></h5></div><hr></li>");*/
+                    str.append("<li><div class='feature-item-para clearfix'><h5><a href='"+xssUrl(websitePath+info.getUrl())+"' title='"+xssText(info.getTitle())+"' class='points' target='_blank'> "+title+"</a></h5></div><hr></li>");*/
                 }
                 info = null;
             }

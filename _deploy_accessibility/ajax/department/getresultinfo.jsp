@@ -149,7 +149,7 @@ try
                     url = (info.getUrl() != null ? info.getUrl() : "").intern();
                     careerId = info.getId();
                     str.append("<tr role='row' class='odd'>");
-                    str.append("<td>"+reportDate+"</td>");
+                    str.append("<td>"+xssEnc(reportDate)+"</td>");
                     str.append("<td>");
                     if(!url.equals("")){
                         str.append("<a href='"+xssUrl(url)+"'>"+ title +"</a>");

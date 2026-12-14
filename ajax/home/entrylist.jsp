@@ -148,12 +148,12 @@
                                 if(reportDate != null && !reportDate.equals(""))
                                 {
                                     //sb.append("<h5 class=\"new-head\">"+(reportDate)+"</h5>");
-                                    sb.append("<h3 class=\"new-head\">"+(reportDate)+"</h3>");
+                                    sb.append("<h3 class=\"new-head\">"+xssEnc(reportDate)+"</h3>");
                                 }
                                 if(sname != null && !sname.equals(""))
                                 {
                                     //sb.append("<h6 class=\"new-sub-head\">"+(sname)+"</h6>");
-                                    sb.append("<h4 class=\"new-sub-head\">"+(sname)+"</h4>");
+                                    sb.append("<h4 class=\"new-sub-head\">"+xssHtml(sname)+"</h4>");
                                     sb.append("<ul>");
                                 }
 
@@ -223,8 +223,8 @@
                                             sb.append("</div>");
                                             sb.append("<div class=\"modal-body mod_body\">");
                                                     sb.append("<div class=\"date_area\">");
-                                                            sb.append("<div class=\"date_left new-head\">"+(reportDate)+"</div>");
-                                                            sb.append("<div class=\"order new-head\">"+(subSection)+"</div>");
+                                                            sb.append("<div class=\"date_left new-head\">"+xssEnc(reportDate)+"</div>");
+                                                            sb.append("<div class=\"order new-head\">"+xssEnc(subSection)+"</div>");
                                                     sb.append("</div>");
                                                     sb.append("<div class=\"head_title\"><h1>"+(title)+"</h1></div>");
                                                     sb.append("<div class=\"text_keyword\">");
@@ -263,7 +263,7 @@
                                     }
                                                             sb.append("</table>");
                                                     sb.append("</div>");
-                                                    sb.append("<div class=\"go_to\"><a href=\""+(websitePath+url)+"\" class=\"click-link\"><strong>Go To Article</strong></a></div>");
+                                                    sb.append("<div class=\"go_to\"><a href=\""+xssUrl(websitePath+url)+"\" class=\"click-link\"><strong>Go To Article</strong></a></div>");
                                             sb.append("</div>");
                                     sb.append("</div>");
                                     sb.append("</div>");
